@@ -47,7 +47,7 @@ Projects that need API keys read them from environment variables. No keys are st
 
 ## Progress
 
-Currently on day 4 of 100. This section gets updated as I go.
+Currently on day 5 of 100. This section gets updated as I go.
 
 ## Tools
 
